@@ -17,9 +17,3 @@ Hi, Havva here! 👋 — an aspiring **Software Engineer** building my way into 
 **[e-commerce-app](https://github.com/havvanurunal/e-commerce-app)** — Full-stack e-commerce application with product listing, cart, Stripe checkout, and Auth0 authentication, built with reusable shadcn/ui components.
 🔗 [Live Demo](https://e-commerce-app-inky-mu.vercel.app/)
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=havvanurunal&show_icons=true&theme=dark&hide_border=true" alt="Havva's GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=havvanurunal&theme=dark&hide_border=true" alt="Havva's GitHub Streak" height="165"/>
-</p>
